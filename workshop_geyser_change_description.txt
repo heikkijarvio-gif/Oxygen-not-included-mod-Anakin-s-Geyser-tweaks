@@ -1,0 +1,16 @@
+All design and gameplay decisions made by humans. Coded with AI
+
+Adjusts geyser output and eruption cycles to make some underwhelming geysers more interesting.
+
+[table]
+[tr][th]Geyser[/th][th]Temperature (K)[/th][th]Rate per cycle[/th][th]Iteration length[/th][th]Iteration fraction[/th][th]Year length[/th][th]Year fraction[/th][/tr]
+[tr][td]GeyserGeneric_oil_drip[/td][td]363.15[/td][td]1436.79–2624.24[/td][td]600–600[/td][td]1.0–1.0[/td][td]300–360[/td][td]0.70–0.80[/td][/tr]
+[tr][td]GeyserGeneric_hot_po2[/td][td]1173.15[/td][td]200–400[/td][td]60–1140[/td][td]0.10–0.90[/td][td]15000–135000[/td][td]0.40–0.80[/td][/tr]
+[tr][td]GeyserGeneric_slimy_po2[/td][td]333.15[/td][td]200–400[/td][td]2700–3300[/td][td]0.005–0.01[/td][td]2700–3300[/td][td]0.40–0.80[/td][/tr]
+[tr][td]GeyserGeneric_chlorine_gas[/td][td]5000.0[/td][td]73.7696–147.5391[/td][td]60–1140[/td][td]0.10–0.90[/td][td]15000–135000[/td][td]0.40–0.80[/td][/tr]
+[tr][td]GeyserGeneric_chlorine_gas_cool[/td][td]240.15[/td][td]400–800[/td][td]60–1140[/td][td]0.10–0.90[/td][td]15000–135000[/td][td]0.40–0.80[/td][/tr]
+[tr][td]GeyserGeneric_hot_co2[/td][td]773.15[/td][td]410.4282–820.8563[/td][td]60–1140[/td][td]0.10–0.90[/td][td]15000–135000[/td][td]0.40–0.80[/td][/tr]
+[tr][td]GeyserGeneric_liquid_co2[/td][td]218.0[/td][td]838.8791–1677.7582[/td][td]60–1140[/td][td]0.10–0.90[/td][td]15000–135000[/td][td]0.40–0.80[/td][/tr]
+[/table]
+
+https://github.com/heikkijarvio-gif/Oxygen-not-included-mod-Anakin-s-Geyser-tweaks
